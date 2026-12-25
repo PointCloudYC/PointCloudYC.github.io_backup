@@ -1,0 +1,19 @@
+# Disallow Anthropic automated training, search indexing, and capture bots
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: Claude-SearchBot
+Disallow: /
+
+User-agent: anthropic-ai
+Disallow: /
+
+User-agent: Claude-Web
+Disallow: /
+
+# Permit human-initiated on-demand lookups (MITNC-1.1 Section 2(d))
+User-agent: Claude-User
+Allow: /
+
+User-agent: *
+Allow: /
